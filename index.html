@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<link rel="stylesheet" type="text/css" href="sw2.css">
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+<title>Classmate System</title>
+</head>
+
+<center>
+<h1 id="title">Grade 10 Classmate System</h1>
+<p id="description" style="opacity: 1px;">Easily make a list of all your classmates w/ their favorite subjects by adding and showing!</p>
+<br>
+</center>
+
+<div class="container1">
+<label>Name:</label><br>
+<input type="text" id="cname" placeholder="...?" class="form-control"><br>
+<label>Section:</label><br>
+<input type="text" id="csection" placeholder="...?" class="form-control"><br>
+<label>Favorite Subject:</label><br>
+<input type="text" id="cfavsub" placeholder="...?" class="form-control"><br>
+<button type="button" py-click="addc" class="form-control" id="addc">Add Classmate</button><button type="button" py-click="introduce" class="form-control" id="introduce">Show List</button>
+</div><br><br><center>
+<div class="container2">
+    <p>~Classmate List~</p><br>
+    <div id="output"></div>
+</div></center>
+
+<script type="py" src="main.py"></script>
+</body>
+</html>
